@@ -1,0 +1,15 @@
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.AssemblyInfoInputs.cache
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.AssemblyInfo.cs
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.csproj.CoreCompileInputs.cache
+C:\Users\Edsil\source\repos\banco de terça\bin\Debug\net10.0\banco de terça.exe
+C:\Users\Edsil\source\repos\banco de terça\bin\Debug\net10.0\banco de terça.deps.json
+C:\Users\Edsil\source\repos\banco de terça\bin\Debug\net10.0\banco de terça.runtimeconfig.json
+C:\Users\Edsil\source\repos\banco de terça\bin\Debug\net10.0\banco de terça.dll
+C:\Users\Edsil\source\repos\banco de terça\bin\Debug\net10.0\banco de terça.pdb
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.dll
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\refint\banco de terça.dll
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.pdb
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de terça.genruntimeconfig.cache
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\ref\banco de terça.dll
+C:\Users\Edsil\source\repos\banco de terça\obj\Debug\net10.0\banco de.92EB8CF7.Up2Date
